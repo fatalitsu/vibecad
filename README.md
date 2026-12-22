@@ -28,4 +28,6 @@ AutoCAD este marcă înregistrată a Autodesk, iar Claude aparține Anthropic. P
 ## Drepturi
 © 2026 fatalitsu. Toate drepturile rezervate.
 
+Programul poate fi descărcat și folosit gratuit. Nu este permisă redistribuirea, modificarea sau vânzarea lui fără acordul autorului. Este oferit ca atare, fără garanții.
+
 Bibliotecile incluse își păstrează licențele, livrate în arhivă.
