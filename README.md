@@ -1,33 +1,35 @@
 # vibeCAD
 
-Proiectează mobilier în AutoCAD prin Claude Code. Descrii piesa în cuvinte, iar vibeCAD construiește solidele 3D, face planșele 2D (vederi, secțiuni, detalii, cote, indicator, tabel de componență) și le verifică pe reguli de desen.
+Designs furniture in AutoCAD through Claude Code. You describe the piece in words, and vibeCAD builds the 3D solids, produces the 2D drawings (views, sections, details, dimensions, title block, parts list) and checks them against drafting rules.
 
-## Ce trebuie
-- Windows 10 sau 11, pe 64 de biți
-- AutoCAD 2026 (nu LT), deschis
+The skill instructions, the rules and the text on the drawings are in Romanian.
+
+## Requirements
+- Windows 10 or 11, 64-bit
+- AutoCAD 2026 (not LT), running
 - Claude Code
-- opțional, FreeCAD 1.1, pentru exportul STEP
+- optional: FreeCAD 1.1, for STEP export
 
-## Instalare
-1. Descarcă arhiva din [Releases](../../releases) și dezarhiveaz-o într-un folder al tău.
-2. Deschide folderul în Claude Code și aprobă serverul `vibecad`.
-3. Scrie, de exemplu: `/vibeCAD noptieră 450 × 400 × 550 din PAL de 18, cu un sertar`.
+## Installation
+1. Download the archive from [Releases](../../releases) and extract it to a folder of your own.
+2. Open the `vibecad` folder in Claude Code and approve the `vibecad` server.
+3. Ask for a piece, for example: `/vibeCAD nightstand 450 × 400 × 550, 18 mm chipboard, one drawer`.
 
-Programul nu e semnat digital, deci Windows poate afișa un avertisment la prima pornire.
+The program is not digitally signed, so Windows may show a warning the first time it runs.
 
-## Setări
-În `setari.json` schimbi numele din indicator, codul și fontul. Cu `"cod": "-"` codurile rămân „-”; cu `"cod": "auto"` se numerotează singure.
+## Settings
+Edit `setari.json` to change the names in the title block, the part codes and the font. With `"cod": "-"` all codes stay "-"; with `"cod": "auto"` they are numbered automatically.
 
-## Limite
-- Regulile sunt orientative. Planșele nu sunt garantate conforme cu un standard și trebuie verificate de un om înainte de fabricație.
-- Feroneria e desenată simplificat. Găurile se iau din fișa tehnică a produsului cumpărat.
-- Nu face piese înclinate în două plane, forme strunjite sau fronturi desenate deschise.
+## Limitations
+- The rules are for guidance only. The drawings are not guaranteed to comply with any standard and must be checked by a person before manufacturing.
+- Hardware is drawn in simplified form. Take the drilling positions from the data sheet of the product you buy.
+- It cannot make parts inclined in two planes, turned shapes, or fronts drawn open.
 
-AutoCAD este marcă înregistrată a Autodesk, iar Claude aparține Anthropic. Proiectul nu are legătură cu aceste companii.
+AutoCAD is a registered trademark of Autodesk, and Claude belongs to Anthropic. This project is not affiliated with either company.
 
-## Drepturi
-© 2026 fatalitsu. Toate drepturile rezervate.
+## Rights
+© 2026 fatalitsu. All rights reserved.
 
-Programul poate fi descărcat și folosit gratuit. Nu este permisă redistribuirea, modificarea sau vânzarea lui fără acordul autorului. Este oferit ca atare, fără garanții.
+The program may be downloaded and used free of charge. Redistributing, modifying or selling it is not permitted without the author's consent. It is provided as is, without any warranty.
 
-Bibliotecile incluse își păstrează licențele, livrate în arhivă.
+The bundled libraries keep their own licences, included in the archive (`LICENTE.txt`).
